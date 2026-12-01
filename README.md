@@ -310,8 +310,8 @@ A high confidence score does not guarantee a correct diagnosis. The application 
 B.Tech – Computer Science and Engineering
 Specialization: Artificial Intelligence and Machine Learning
 
-- GitHub: [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [https://www.linkedin.com/in/YOUR_PROFILE/](https://www.linkedin.com/in/YOUR_PROFILE/)
+- GitHub: https://github.com/Asritha-7788
+- LinkedIn: https://www.linkedin.com/in/asritha-gunturu-658358289
 
 ---
 
