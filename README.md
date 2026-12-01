@@ -1,9 +1,5 @@
 # 🌿 Plant Disease Detection Using Transfer Learning
 
-\<p align="center">   \*\*An AI-powered deep learning application for automated plant disease identification using leaf images.\*\* \</p>
-
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.11-blue?logo=python](https://img.shields.io/badge/Python-3.11-blue?logo=python))   ![TensorFlow]\([https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow))   ![Streamlit]\([https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit))   ![Docker]\([https://img.shields.io/badge/Docker-Containerization-blue?logo=docker](https://img.shields.io/badge/Docker-Containerization-blue?logo=docker))   ![Deep Learning]\([https://img.shields.io/badge/AI-Transfer%20Learning-purple](https://img.shields.io/badge/AI-Transfer%20Learning-purple)) \</p>
-
 ---
 
 ## 📌 Project Overview
